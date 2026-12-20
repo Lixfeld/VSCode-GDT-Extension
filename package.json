@@ -46,14 +46,12 @@
         {
             "id": "ldt",
             "aliases": ["LDT", "ldt"],
-            "extensions": [".ldt",".LDT"],
-            "firstLine": "^\\d{3}8000(8220|8230)"
+            "extensions": [".ldt",".LDT"]
         },
         {
             "id": "kvdt",
             "aliases": ["KVDT", "kvdt"],
-            "extensions": [".con",".CON"],
-            "firstLine": "^\\d{3}8000con0"
+            "extensions": [".con",".CON"]
         }],
         "grammars": [{
             "language": "gdt",

@@ -1,5 +1,5 @@
-// KVDT – Quelle: KBV, Datensatzbeschreibung KVDT Version 6.09 (Container- und ADT-Feldtabelle)
-// KADT-, SADT- und Hybrid-DRG-spezifische Felder sind nicht enthalten.
+// Source:
+// DATENSATZBESCHREIBUNG KVDT (Version 6.09 / 2026-11-13) - Container- und ADT-Feldtabelle
 export const recordTypes: {[key: string]: string} = {
     'con0': 'Container-Header',
     'con9': 'Container-Abschluss',
@@ -110,7 +110,7 @@ export const fieldIdentifiers: {[key: string]: string} = {
     '4106': 'Kostenträger-Abrechnungsbereich (KTAB)',
     '4108': 'Zulassungsnummer (mobiles Lesegerät)',
     '4109': 'Letzter Einlesetag der Versichertenkarte im Quartal',
-    '4110': 'VersicherungsschutzEnde',
+    '4110': 'Versicherungsschutz-Ende',
     '4111': 'Kostentraegerkennung',
     '4112': 'eEB vorhanden',
     '4114': 'Vermittlungscode',
@@ -123,7 +123,7 @@ export const fieldIdentifiers: {[key: string]: string} = {
     '4126': 'SKT-Bemerkungen',
     '4131': 'BesonderePersonengruppe',
     '4132': 'DMP_Kennzeichnung',
-    '4133': 'VersicherungsschutzBeginn',
+    '4133': 'Versicherungsschutz-Beginn',
     '4134': 'Kostentraegername',
     '4202': 'Unfall, Unfallfolgen',
     '4204': 'eingeschränkter Leistungsanspruch gemäß §16 Abs. 3a SGB V',

@@ -22,7 +22,7 @@ interface LanguageDictionary {
 }
 
 /**
- * Try get field type description for the selected language and file type (gdt, ldt, kvdt)
+ * Try get field type description for the selected language and file type
  */
 export function GetFieldTypeDescription(key: string, languageId: string = GDT): string | undefined {
     let customFieldIdentifiers = vscode.workspace.getConfiguration(GDT)[CustomFieldIdentifiers];
@@ -38,7 +38,7 @@ export function GetFieldTypeDescription(key: string, languageId: string = GDT): 
 }
 
 /**
- * Try get record type description for the selected language and file type (gdt, ldt, kvdt)
+ * Try get record type description for the selected language and file type
  */
 export function GetRecordTypeDescription(key: string, languageId: string = GDT): string | undefined {
     let customRecordTypes = vscode.workspace.getConfiguration(GDT)[CustomRecordTypes];
@@ -69,9 +69,6 @@ function GetDictionaries(languageId: string): LanguageDictionary[] {
     }
 }
 
-/**
- * Get GDT dictionary for the selected language
- */
 function GetGdtDictionary(): LanguageDictionary {
     const language: string = vscode.workspace.getConfiguration(GDT)[Language];
     if (language == German)

@@ -1,3 +1,6 @@
+// Sources:
+// GDT 3.0 Device data volume (2013-10-01) - Field chart
+// Device Data Transfer (GDT) 3.5 Data set description (Version 3.5 / 2022-10-25) - Field Table
 export const recordTypes: {[key: string]: string} = {
     '6300': 'Request master data',
     '6301': 'Transmission of master data',
@@ -8,7 +11,7 @@ export const recordTypes: {[key: string]: string} = {
 }
 
 export const fieldIdentifiers: {[key: string]: string} = {
-    '0001': 'Version of the record description', // Version 3.5
+    '0001': 'Version of the dataset description', // Version 3.5
     '0102': 'Person/company responsible for software',
     '0103': 'Software',
     '0132': 'Release stage of software',
@@ -121,9 +124,9 @@ export const fieldIdentifiers: {[key: string]: string} = {
     '8003': 'End of object',    // Version 3.1
     '8004': 'Record length',    // Version 3.1
     '8100': 'Record length',
-    '8112': 'Request (object attribute → Obj_0012)', // Version 3.5
-    '8133': 'Header data GDT (object attribute → Obj_0033)', // Version 3.5
-    '8157': 'Examination result GDT (object attribute → Obj_0057)', // Version 3.5
+    '8112': 'Request_GDT',              // Version 3.5
+    '8133': 'Header data GDT',          // Version 3.5
+    '8157': 'Examination result GDT',   // Version 3.5
     '8200': 'ObjektIdent',
     '8201': 'End of object',
     '8202': 'End of record',

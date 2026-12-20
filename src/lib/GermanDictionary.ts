@@ -1,3 +1,6 @@
+// Sources:
+// GDT 3.0 Gerätedaten-Träger (Version 3.0 / 2013-10-01) - Feldtabelle
+// Geräte-Daten-Transfer (GDT) 3.5 Satzbeschreibung (Version 3.5.3 / 2024-03-05) - Feldtabelle
 export const recordTypes: {[key: string]: string} = {
     '6300': 'Stammdaten anfordern',
     '6301': 'Stammdaten übermitteln',
@@ -121,9 +124,9 @@ export const fieldIdentifiers: {[key: string]: string} = {
     '8003': 'Objektende',   // Version 3.1
     '8004': 'Satzlänge',    // Version 3.1
     '8100': 'Satzlänge',
-    '8112': 'Anforderung (Objektattribut → Obj_0012)', // Version 3.5
-    '8133': 'Kopfdaten_GDT (Objektattribut → Obj_0033)', // Version 3.5
-    '8157': 'Untersuchungsergebnis_GDT (Objektattribut → Obj_0057)', // Version 3.5
+    '8112': 'Anforderung',                  // Version 3.5
+    '8133': 'Kopfdaten_GDT',                // Version 3.5
+    '8157': 'Untersuchungsergebnis_GDT',    // Version 3.5
     '8200': 'ObjektIdent',
     '8201': 'Objektende',
     '8202': 'Satzende',
