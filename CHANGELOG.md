@@ -2,6 +2,14 @@
 
 All notable changes to the "gdt" extension will be documented in this file.
 
+## 2.1.0
+- New languages LDT and KVDT
+- New field identifiers for GDT 3.5
+- Set default encoding to ISO 8859-15 and line endings to CRLF
+- Fix: Tooltips were created for unknown field identifiers
+
+Contributed by [@pocra](https://github.com/pocra)
+
 ## 2.0.0
 - New Option: Add custom field identifiers and record types
 - Converting existing JavaScript to TypeScript
